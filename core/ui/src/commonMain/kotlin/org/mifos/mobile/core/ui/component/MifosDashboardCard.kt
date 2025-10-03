@@ -170,10 +170,9 @@ fun MifosDashboardCard(
 @Composable
 fun MifosAccountApplyDashboard(
     onOpenAccountClick: () -> Unit,
-    modifier: Modifier = Modifier,
 ) {
     MifosCustomCard(
-        modifier = modifier
+        modifier = Modifier
             .padding(horizontal = DesignToken.padding.largeIncreased)
             .border(
                 0.5.dp,

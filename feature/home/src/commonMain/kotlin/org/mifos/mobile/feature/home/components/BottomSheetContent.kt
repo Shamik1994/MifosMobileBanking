@@ -89,7 +89,7 @@ internal fun BottomSheetContent(
 internal fun BottomSheetIconContainer(
     onClick: (BottomSheetItemType) -> Unit,
 ) {
-    BottomSheetItemType.entries.forEach {
+    BottomSheetItemType.entries.forEach { it ->
         MifosCustomCard(
             modifier = Modifier
                 .fillMaxWidth()
